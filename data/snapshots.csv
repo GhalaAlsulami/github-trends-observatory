@@ -1581,3 +1581,13 @@ C++,25040,boykopovar/AnyPS5,63245,https://github.com/boykopovar/AnyPS5,Tool for 
 Kotlin,10335,librepods-org/librepods,31025,https://github.com/librepods-org/librepods,AirPods liberated from Apple's ecosystem.,2026-11-29
 Swift,9062,apple/container,52149,https://github.com/apple/container,"A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon. ",2026-11-29
 Ruby,1545,we-promise/sure,18421,https://github.com/we-promise/sure,The personal finance app for everyone (by everyone),2026-11-29
+Python,177138,NousResearch/hermes-agent,267265,https://github.com/NousResearch/hermes-agent,The agent that grows with you,2026-11-30
+JavaScript,49711,affaan-m/ECC,313610,https://github.com/affaan-m/ECC,"The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",2026-11-30
+TypeScript,78438,morluto/rea,484696,https://github.com/morluto/rea,"Reverse engineer anything with agents, from app behavior down to native binaries.",2026-11-30
+Rust,29985,ultraworkers/claw-code,194688,https://github.com/ultraworkers/claw-code,"An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",2026-11-30
+Go,21146,JuliusBrussee/caveman,123965,https://github.com/JuliusBrussee/caveman,"why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",2026-11-30
+Java,12937,floci-io/floci,32232,https://github.com/floci-io/floci,"Light, fluffy, and always free - The AWS Local Emulator alternative",2026-11-30
+C++,25440,boykopovar/AnyPS5,63416,https://github.com/boykopovar/AnyPS5,Tool for automatic PS5 executables porting to Linux and Windows,2026-11-30
+Kotlin,10376,librepods-org/librepods,31043,https://github.com/librepods-org/librepods,AirPods liberated from Apple's ecosystem.,2026-11-30
+Swift,9102,apple/container,52177,https://github.com/apple/container,"A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon. ",2026-11-30
+Ruby,1545,we-promise/sure,18568,https://github.com/we-promise/sure,The personal finance app for everyone (by everyone),2026-11-30
