@@ -1628,3 +1628,12 @@ Java,13106,floci-io/floci,32352,https://github.com/floci-io/floci,"Light, fluffy
 C++,25555,boykopovar/AnyPS5,63756,https://github.com/boykopovar/AnyPS5,Tool for automatic PS5 executables porting to Linux and Windows,2026-12-05
 Kotlin,10561,librepods-org/librepods,31103,https://github.com/librepods-org/librepods,AirPods liberated from Apple's ecosystem.,2026-12-05
 Swift,9249,apple/container,52242,https://github.com/apple/container,"A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon. ",2026-12-05
+Python,178705,NousResearch/hermes-agent,268729,https://github.com/NousResearch/hermes-agent,The agent that grows with you,2026-12-06
+JavaScript,50429,affaan-m/ECC,317545,https://github.com/affaan-m/ECC,"The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",2026-12-06
+TypeScript,79059,morluto/rea,491180,https://github.com/morluto/rea,"Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",2026-12-06
+Rust,31061,ultraworkers/claw-code,194635,https://github.com/ultraworkers/claw-code,"An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",2026-12-06
+Go,21418,JuliusBrussee/caveman,125215,https://github.com/JuliusBrussee/caveman,"why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",2026-12-06
+Java,13137,floci-io/floci,32365,https://github.com/floci-io/floci,"Light, fluffy, and always free - The AWS Local Emulator alternative",2026-12-06
+C++,25631,boykopovar/AnyPS5,63793,https://github.com/boykopovar/AnyPS5,Tool for automatic PS5 executables porting to Linux and Windows,2026-12-06
+Kotlin,10596,librepods-org/librepods,31119,https://github.com/librepods-org/librepods,AirPods liberated from Apple's ecosystem.,2026-12-06
+Swift,9281,apple/container,52242,https://github.com/apple/container,"A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon. ",2026-12-06
