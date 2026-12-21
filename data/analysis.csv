@@ -1,9 +1,5 @@
 language,total_repos,top_repo_name,top_repo_stars,top_repo_url,snapshot_date,share_pct,trend,is_surge
-Python,184038,NousResearch/hermes-agent,274752,https://github.com/NousResearch/hermes-agent,2026-12-20,43.3,rising,YES
-TypeScript,81002,morluto/rea,505340,https://github.com/morluto/rea,2026-12-20,19.06,rising,YES
-JavaScript,52642,affaan-m/ECC,325525,https://github.com/affaan-m/ECC,2026-12-20,12.39,rising,YES
-Rust,33326,anomalyco/opencode,234690,https://github.com/anomalyco/opencode,2026-12-20,7.84,rising,YES
-C++,26978,Niko1221/Strata,66682,https://github.com/Niko1221/Strata,2026-12-20,6.35,rising,YES
-Go,22055,JuliusBrussee/caveman,127782,https://github.com/JuliusBrussee/caveman,2026-12-20,5.19,rising,YES
-Java,13472,floci-io/floci,32636,https://github.com/floci-io/floci,2026-12-20,3.17,rising,YES
-Kotlin,11485,librepods-org/librepods,31330,https://github.com/librepods-org/librepods,2026-12-20,2.7,rising,YES
+Python,184453,NousResearch/hermes-agent,275152,https://github.com/NousResearch/hermes-agent,2026-12-21,52.42,rising,YES
+TypeScript,81143,morluto/rea,506606,https://github.com/morluto/rea,2026-12-21,23.06,rising,YES
+JavaScript,52794,affaan-m/ECC,326175,https://github.com/affaan-m/ECC,2026-12-21,15.0,rising,YES
+Rust,33482,anomalyco/opencode,235031,https://github.com/anomalyco/opencode,2026-12-21,9.52,rising,YES
