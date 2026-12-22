@@ -1,5 +1,10 @@
 language,total_repos,top_repo_name,top_repo_stars,top_repo_url,snapshot_date,share_pct,trend,is_surge
-Python,184453,NousResearch/hermes-agent,275152,https://github.com/NousResearch/hermes-agent,2026-12-21,52.42,rising,YES
-TypeScript,81143,morluto/rea,506606,https://github.com/morluto/rea,2026-12-21,23.06,rising,YES
-JavaScript,52794,affaan-m/ECC,326175,https://github.com/affaan-m/ECC,2026-12-21,15.0,rising,YES
-Rust,33482,anomalyco/opencode,235031,https://github.com/anomalyco/opencode,2026-12-21,9.52,rising,YES
+Python,184783,NousResearch/hermes-agent,275417,https://github.com/NousResearch/hermes-agent,2026-12-22,42.32,rising,YES
+TypeScript,81257,morluto/rea,507610,https://github.com/morluto/rea,2026-12-22,18.61,rising,YES
+JavaScript,52918,affaan-m/ECC,326668,https://github.com/affaan-m/ECC,2026-12-22,12.12,rising,YES
+Rust,33624,anomalyco/opencode,235300,https://github.com/anomalyco/opencode,2026-12-22,7.7,rising,YES
+C++,26918,Niko1221/Strata,67748,https://github.com/Niko1221/Strata,2026-12-22,6.17,rising,YES
+Go,22148,JuliusBrussee/caveman,128213,https://github.com/JuliusBrussee/caveman,2026-12-22,5.07,rising,YES
+Java,13516,floci-io/floci,32668,https://github.com/floci-io/floci,2026-12-22,3.1,rising,YES
+Kotlin,11590,librepods-org/librepods,31360,https://github.com/librepods-org/librepods,2026-12-22,2.65,rising,YES
+Swift,9855,apple/container,52740,https://github.com/apple/container,2026-12-22,2.26,rising,YES
