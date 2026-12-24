@@ -1,7 +1,9 @@
 language,total_repos,top_repo_name,top_repo_stars,top_repo_url,snapshot_date,share_pct,trend,is_surge
-Python,185152,NousResearch/hermes-agent,275676,https://github.com/NousResearch/hermes-agent,2026-12-23,47.5,rising,YES
-TypeScript,81409,morluto/rea,508675,https://github.com/morluto/rea,2026-12-23,20.89,rising,YES
-JavaScript,52994,affaan-m/ECC,327305,https://github.com/affaan-m/ECC,2026-12-23,13.6,rising,YES
-Rust,34476,anomalyco/opencode,235544,https://github.com/anomalyco/opencode,2026-12-23,8.84,rising,YES
-Go,22201,JuliusBrussee/caveman,128404,https://github.com/JuliusBrussee/caveman,2026-12-23,5.7,rising,YES
-Java,13560,floci-io/floci,32684,https://github.com/floci-io/floci,2026-12-23,3.48,rising,YES
+Python,185310,NousResearch/hermes-agent,275907,https://github.com/NousResearch/hermes-agent,2026-12-24,43.24,rising,YES
+TypeScript,81516,morluto/rea,509660,https://github.com/morluto/rea,2026-12-24,19.02,rising,YES
+JavaScript,52835,affaan-m/ECC,327739,https://github.com/affaan-m/ECC,2026-12-24,12.33,rising,YES
+Rust,34622,anomalyco/opencode,235917,https://github.com/anomalyco/opencode,2026-12-24,8.08,rising,YES
+C++,27062,Niko1221/Strata,68721,https://github.com/Niko1221/Strata,2026-12-24,6.31,rising,YES
+Go,22240,JuliusBrussee/caveman,128569,https://github.com/JuliusBrussee/caveman,2026-12-24,5.19,rising,YES
+Java,13590,floci-io/floci,32693,https://github.com/floci-io/floci,2026-12-24,3.17,rising,YES
+Kotlin,11417,librepods-org/librepods,31383,https://github.com/librepods-org/librepods,2026-12-24,2.66,rising,YES
