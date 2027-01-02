@@ -1853,3 +1853,12 @@ Java,13841,floci-io/floci,32784,https://github.com/floci-io/floci,"Light, fluffy
 C++,27983,Niko1221/Strata,72734,https://github.com/Niko1221/Strata,"Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",2027-01-01
 Kotlin,11871,librepods-org/librepods,31525,https://github.com/librepods-org/librepods,AirPods liberated from Apple's ecosystem.,2027-01-01
 Swift,10213,apple/container,52868,https://github.com/apple/container,"A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon. ",2027-01-01
+Python,188577,NousResearch/hermes-agent,278978,https://github.com/NousResearch/hermes-agent,The agent that grows with you,2027-01-02
+JavaScript,54198,affaan-m/ECC,333507,https://github.com/affaan-m/ECC,"The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",2027-01-02
+TypeScript,82679,morluto/rea,520387,https://github.com/morluto/rea,"Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",2027-01-02
+Rust,35495,anomalyco/opencode,238922,https://github.com/anomalyco/opencode,The open source coding agent.,2027-01-02
+Go,22618,JuliusBrussee/caveman,130026,https://github.com/JuliusBrussee/caveman,"why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",2027-01-02
+Java,13878,floci-io/floci,32793,https://github.com/floci-io/floci,"Light, fluffy, and always free - The AWS Local Emulator alternative",2027-01-02
+C++,28106,Niko1221/Strata,73248,https://github.com/Niko1221/Strata,"Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",2027-01-02
+Kotlin,11934,librepods-org/librepods,31544,https://github.com/librepods-org/librepods,AirPods liberated from Apple's ecosystem.,2027-01-02
+Swift,10254,apple/container,52880,https://github.com/apple/container,"A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon. ",2027-01-02
